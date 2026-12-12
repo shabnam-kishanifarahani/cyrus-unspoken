@@ -63,6 +63,10 @@ This project builds on the **domain and workflow** of Saman Abdolrashidi's earli
 
 ## Academic attribution and related work
 
-The original collaborative KRKE project was developed by **Shabnam Kishanifarahani, Saman Abdolrashidi and Mahboobeh Shafaei Darestani**. This repository presents the rule-based coursework prototype. A separate experimental hybrid extension adds optional ontology-guided model extraction, semantic validation and human review. See the [companion hybrid repository](https://github.com/shabnamkf/cyrus-unspoken-hybrid) once published.
+The original collaborative KRKE project was developed by **Shabnam Kishanifarahani, Saman Abdolrashidi and Mahboobeh Shafaei Darestani**. This repository presents the rule-based coursework prototype.
 
 The public portfolio copy retains the original research code, datasets, ontology, queries, generated outputs and evidence browser. Internal group-review and instructor-feedback notes and the original slide deck remain in the academic archive; the presentation notes are retained. No general reuse license has been selected.
+
+## Research Extension
+
+This project was later extended into [Cyrus Unspoken Hybrid](https://github.com/shabnamkf/cyrus-unspoken-hybrid), which introduces ontology-guided AI-assisted knowledge extraction, semantic validation and human review.
