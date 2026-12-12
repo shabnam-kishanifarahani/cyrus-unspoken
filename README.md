@@ -2,7 +2,7 @@
 
 **Knowledge Representation & Extraction | University of Bologna**
 
-[Explore the Interactive Knowledge Graph](https://shabnamkf.github.io/cyrus-unspoken/web/index.html)
+[Explore the Interactive Knowledge Graph](https://shabnam-kishanifarahani.github.io/cyrus-unspoken/web/index.html)
 
 Cyrus Unspoken explores source-grounded tacit roles in accounts of Cyrus the Great through ontology engineering, phrase-based extraction and rule-based semantic inference. The project keeps interpretations attached to their narrative evidence rather than treating roles as objective attributes of the historical figure.
 
@@ -69,4 +69,4 @@ The public portfolio copy retains the original research code, datasets, ontology
 
 ## Research Extension
 
-This project was later extended into [Cyrus Unspoken Hybrid](https://github.com/shabnamkf/cyrus-unspoken-hybrid), which introduces ontology-guided AI-assisted knowledge extraction, semantic validation and human review.
+This project was later extended into [Cyrus Unspoken Hybrid](https://github.com/shabnam-kishanifarahani/cyrus-unspoken-hybrid), which introduces ontology-guided AI-assisted knowledge extraction, semantic validation and human review.
