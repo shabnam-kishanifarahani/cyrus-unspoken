@@ -2,6 +2,8 @@
 
 **Knowledge Representation & Extraction | University of Bologna**
 
+[Explore the Interactive Knowledge Graph](https://shabnamkf.github.io/cyrus-unspoken/web/index.html)
+
 Cyrus Unspoken explores source-grounded tacit roles in accounts of Cyrus the Great through ontology engineering, phrase-based extraction and rule-based semantic inference. The project keeps interpretations attached to their narrative evidence rather than treating roles as objective attributes of the historical figure.
 
 The research question is: **How can explicit narrated actions be connected to implicit portrayals of a historical figure without treating those portrayals as historical facts?**
